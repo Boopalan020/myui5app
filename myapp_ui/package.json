@@ -17,6 +17,9 @@
         "ui5-task-zipper": "^0.5.0",
         "mbt": "^1.2.18"
     },
+    "overrides": {
+        "tar": "^8.0.2"
+    },
     "scripts": {
         "start": "fiori run --open \"test/flpSandbox.html?sap-ui-xx-viewCache=false#commyuiappmyappui-display\"",
         "start-local": "fiori run --config ./ui5-local.yaml --open \"test/flpSandbox.html?sap-ui-xx-viewCache=false#commyuiappmyappui-display\"",
